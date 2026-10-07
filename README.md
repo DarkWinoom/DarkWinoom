@@ -25,9 +25,10 @@ $ cat about.md
 
 ## 04 / 随时开玩
 
-- 🏞️ **[微缩山水](https://github.com/DarkWinoom/miniature-shanshui)** · 从漓江兴坪到周庄双桥，在浏览器里转动一方微缩景观 `WEBGL`
+- 🎵 **[Playlist Avatar](https://github.com/DarkWinoom/playlist-avatar)** · 网易云 / QQ 音乐歌单、自己的照片，或一张原创图。 选个风格，轻轻调整，做出属于你的头像与封面 `APP`
 - 🎮 **[Mini Games](https://github.com/DarkWinoom/mini-games)** · 把七款经典小游戏装进一台怀旧街机。打开浏览器，挑一款游戏，随时来一局 `GAME`
 - 🌏 **[ORBITAL · 太阳系探索](https://github.com/DarkWinoom/solar-system-explorer)** · 打开一扇通往太阳系的窗。以现实世界的节奏，在三维空间中探索太阳、八大行星和月球 `WEBGPU`
+- 🏞️ **[微缩山水](https://github.com/DarkWinoom/miniature-shanshui)** · 从漓江兴坪到周庄双桥，在浏览器里转动一方微缩景观 `WEBGL`
 
 ---
 
