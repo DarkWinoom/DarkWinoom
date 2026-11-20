@@ -13,15 +13,12 @@ $ cat about.md
 - 🖥️ **[Vue3 多平台后端管理模板](https://github.com/DarkWinoom/vue3-admin-electron-scaffold)** · 基于 Vue3 + TypeScript + Electron + Element Plus 构建的 admin 脚手架 `VUE3`
 - 📱 **[NutUI UniApp Cli 模板](https://github.com/DarkWinoom/uni-app-scaffold)** · 基于 Vue3 + TypeScript + nutui-uniapp 搭建的移动端跨平台应用脚手架 `VUE3`
 
-## 02 / 效率提升
+## 02 / 脚本工具
 
-- 💰 **[稳健生财](https://github.com/DarkWinoom/resilient-riches)** · 个人理财记账小应用，可自定义分类进行全面整合统计，支持按天录入，数据均保存在本地 `APP`
+- 💰 **[NGA 提醒助手](https://github.com/DarkWinoom/NGA-reminder)** · 订阅并管理 NGA 主题用户并在他们发新回复时通过系统通道提醒你。同一个主题可以订阅多位用户 `APP`
 - 🐳 **[docker-mysql](https://github.com/DarkWinoom/docker-mysql)** · 本地调试用的 MySQL 8 + phpMyAdmin 栈，通过 docker compose 一键部署 `DOCKER`
-
-## 03 / 油猴脚本
-
-- ⏱️ **[B 站合集页统计助手](https://github.com/DarkWinoom/tampermonkey-bilibili-collection-stats)** · 显示 B 站合集总时长、当前进度、剩余时长的 tooltips 小工具 `TM`
-- ⭐ **[B 站收藏夹增强工具](https://github.com/DarkWinoom/tampermonkey-bilibili-marks)** · 全新的 B 站收藏功能，支持分类与视频进度收藏，可进行一键静态页分享 `TM`
+- ⏱️ **[B 站合集页统计助手](https://github.com/DarkWinoom/tampermonkey-bilibili-collection-stats)** · 显示 B 站合集总时长、当前进度、剩余时长的 tooltips 小工具 `TAMPERMONKEY`
+- ⭐ **[B 站收藏夹增强工具](https://github.com/DarkWinoom/tampermonkey-bilibili-marks)** · 全新的 B 站收藏功能，支持分类与视频进度收藏，可进行一键静态页分享 `TAMPERMONKEY`
 
 ## 04 / 随时开玩
 
