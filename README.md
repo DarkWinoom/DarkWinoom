@@ -1,13 +1,16 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="DarkWinoom" width="100%">
+  <img src="assets/flux.webp" alt="DarkWinoom" width="100%">
 </p>
 
 ```bash
 $ cat about.md
-专注编程，拥抱开源，借助 AI 把每一个想法直接写成可运行的现实。
+专注编程，拥抱开源，
+借助 AI 把每一个想法直接写成可运行的现实。
 ```
 
 ## 01 / 开箱即用
+
+<img src="assets/stack.webp" width="100%" alt="">
 
 - 🐘 **[ThinkPHP 8 后端脚手架](https://github.com/DarkWinoom/tp8-server-scaffold)** · 基于 ThinkPHP 8.2 + MySQL + Swagger 构建的 RESTful API 后端脚手架 `PHP`
 - 🖥️ **[Vue3 多平台后端管理模板](https://github.com/DarkWinoom/vue3-admin-electron-scaffold)** · 基于 Vue3 + TypeScript + Electron + Element Plus 构建的 admin 脚手架 `VUE3`
@@ -15,12 +18,16 @@ $ cat about.md
 
 ## 02 / 脚本工具
 
+<img src="assets/circuit.webp" width="100%" alt="">
+
 - 💰 **[NGA 提醒助手](https://github.com/DarkWinoom/NGA-reminder)** · 订阅并管理 NGA 主题用户并在他们发新回复时通过系统通道提醒你。同一个主题可以订阅多位用户 `APP`
 - 🐳 **[docker-mysql](https://github.com/DarkWinoom/docker-mysql)** · 本地调试用的 MySQL 8 + phpMyAdmin 栈，通过 docker compose 一键部署 `DOCKER`
 - ⏱️ **[B 站合集页统计助手](https://github.com/DarkWinoom/tampermonkey-bilibili-collection-stats)** · 显示 B 站合集总时长、当前进度、剩余时长的 tooltips 小工具 `TAMPERMONKEY`
 - ⭐ **[B 站收藏夹增强工具](https://github.com/DarkWinoom/tampermonkey-bilibili-marks)** · 全新的 B 站收藏功能，支持分类与视频进度收藏，可进行一键静态页分享 `TAMPERMONKEY`
 
-## 04 / 随时开玩
+## 03 / 随时开玩
+
+<img src="assets/horizon.webp" width="100%" alt="">
 
 - 🎵 **[Playlist Avatar](https://github.com/DarkWinoom/playlist-avatar)** · 网易云 / QQ 音乐歌单、自己的照片，或一张原创图。 选个风格，轻轻调整，做出属于你的头像与封面 `APP`
 - 🎮 **[Mini Games](https://github.com/DarkWinoom/mini-games)** · 把七款经典小游戏装进一台怀旧街机。打开浏览器，挑一款游戏，随时来一局 `GAME`
